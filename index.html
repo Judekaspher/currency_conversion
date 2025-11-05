@@ -1,101 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Navbar with Dropdown</title>
-  <style>
-    /* Basic Reset */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-    }
-
-    /* Navbar Container */
-    .navbar {
-      background-color: #333;
-      overflow: hidden;
-    }
-
-    /* Navbar Links */
-    .navbar a {
-      float: left;
-      display: block;
-      color: white;
-      text-align: center;
-      padding: 14px 20px;
-      text-decoration: none;
-    }
-
-    /* Hover Effect */
-    .navbar a:hover {
-      background-color: #575757;
-    }
-
-    /* Dropdown Container */
-    .dropdown {
-      float: left;
-      overflow: hidden;
-    }
-
-    .dropdown .dropbtn {
-      font-size: 16px;
-      border: none;
-      outline: none;
-      color: white;
-      padding: 14px 20px;
-      background-color: inherit;
-      font-family: inherit;
-      margin: 0;
-    }
-
-    /* Dropdown Content */
-    .dropdown-content {
-      display: none;
-      position: absolute;
-      background-color: #f9f9f9;
-      min-width: 160px;
-      z-index: 1;
-    }
-
-    .dropdown-content a {
-      float: none;
-      color: black;
-      padding: 12px 16px;
-      text-decoration: none;
-      display: block;
-      text-align: left;
-    }
-
-    .dropdown-content a:hover {
-      background-color: #ddd;
-    }
-
-    /* Show Dropdown on Hover */
-    .dropdown:hover .dropdown-content {
-      display: block;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enomy-Finance</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+   <!-- <div class="navbar">
+    <label class="logo">Enomy-Finance</label>
+    <ul class="mainnav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a>
+        <ul class="Services">
+            <li><a href="#">Mortage</a></li>
+            <li><a href="#">Mortage</a></li>
+            <li><a href="#">Mortage</a></li>
+        </ul></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Feedback</a></li>
+        <li><a href="#">contact</a></li>
+      
+    </ul>
 
-  <div class="navbar">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <div class="dropdown">
-      <button class="dropbtn">Services ▼</button>
-      <div class="dropdown-content">
-        <a href="#web">Web Design</a>
-        <a href="#app">App Development</a>
-        <a href="#seo">SEO</a>
-      </div>
-    </div>
-    <a href="#contact">Contact</a>
-  </div>
+   </div> -->
+
+<div class="menubar">
+    <h1>Enomy-Finance</h1>
+    
+    <ul class="mainnav">
+        <li class="nav"><a href="#" >Home</a></li>
+        <li class="nav"><a href="#">Services</a>      
+            
+            <ul class="dropdown-content">
+                <!-- <li><a href="#">Mortage</a></li>
+                <li><a href="#">Mortage</a></li>
+                <li><a href="#">Mortage</a></li> -->
+            </ul>     
+        </li>
+    
+            
+         
+        <li class="nav"><a href="#">AboutUs</a></li>
+        <li class="nav"><a href="#">Feedback</a></li>
+        <li class="nav"><a href="#">Contact</a></li>
+    </ul>
+    
+</div>
+
+<div class="currencyconv">
+<form >
+    <h3> Currency conversion</h3>
+    <table>
+            <tr>
+                <td>01 Convert Amount :</td>
+                <td><input type="number" id="input"></td>
+            </tr>
+            <tr>
+                <td>02 Current currency :</td>
+                <td><select name="" id="currentcurrency">
+                    <option value="GBD">GBD</option>
+                     <option value="USD">USD</option>
+                      <option value="EUR">EUR</option>
+                       <option value="BRI">BRI</option>
+                        <option value="JPY">JPY</option>
+                         <option value="TRY">TRY</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td>03 Convert currency :</td>
+                <td><select name="" id="convertcurrency">
+                    <option value="GBD">GBD</option>
+                     <option value="USD">USD</option>
+                      <option value="EUR">EUR</option>
+                       <option value="BRI">BRI</option>
+                        <option value="JPY">JPY</option>
+                         <option value="TRY">TRY</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><button onclick="Convert()" type="submit">Convert</button></td>
+            </tr>
+            <tr>
+                <td>Amount:</td>
+                <td ><h4 id="displayamount"></h4></td>
+            </tr>
+             <tr>
+                <td>Bank fee :</td>
+                <td ><h4 id="bankfee"></h4></td>
+            </tr>
+             <tr>
+                <td>convertAmount:</td>
+                <td ><h4 id="displayconvertAmount"></h4></td>
+            </tr>
+    </table>
+</form>
+</div>
+
+
+<script src="example.js">
+    
+</script>
+
+
+
+
+
+
 
 </body>
 </html>
+
+ 
