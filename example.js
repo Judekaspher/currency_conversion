@@ -18,7 +18,7 @@ display1.innerHTML=amount;
 let display2=document.getElementById("bankfee");
 let display3=document.getElementById("displayconvertAmount");
 
-if(currentcurrency === "GBD"){
+if(currentcurrency === "GBP"){
     convert=amount/GBP;
     currencyConvert(convert); 
     
@@ -88,7 +88,7 @@ else{
  }
 
 function convertAmount(){
-    if(convertcurrency=== "GBD"){
+    if(convertcurrency=== "GBP"){
         convertmoney = convertamount* GBP
         display3.innerHTML=convertmoney.toFixed(3)+ " "+"GBD";
        
