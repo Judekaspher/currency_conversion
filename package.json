@@ -4,7 +4,7 @@
   },
   "name": "enomyfinance",
   "version": "1.0.0",
-  "homepage": "https://github.com/Judekaspher/currency_conversion",
+  "homepage": "https://judekaspher.github.io/currency_conversion",
   "main": "example.js",
   "dependencies": {
     "array-union": "^2.1.0",
@@ -53,8 +53,7 @@
     "universalify": "^2.0.1"
   },
   "scripts": {
-    "predeploy": "npm run deploy",
-    "deploy":"gh-pages -d bulid"
+    "deploy":"gh-pages -d ."
   },
   "author": "judekasper",
   "license": "ISC",
